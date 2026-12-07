@@ -45,51 +45,6 @@
     "id": 1
   },
   {
-    "score": 84,
-    "title": "Client Specialist- Help Desk",
-    "company": "Johns Hopkins Health System",
-    "market": "MD",
-    "city": "Baltimore, MD",
-    "salary": "Not published",
-    "payMin": null,
-    "payMax": null,
-    "employmentType": "Full Time",
-    "roleType": "Help Desk",
-    "sector": "Commercial",
-    "priority": "High",
-    "url": "https://jobs.hopkinsmedicine.org/job/102086/client-speciailst-information-technology-us-md-baltimore-johns-hopkins-health-system/",
-    "reqId": "675865",
-    "clearance": "None",
-    "certRequired": false,
-    "certNote": "",
-    "notes": "Entry-level hospital IT help desk role - evaluating user needs, resolving hardware and software issues, installing and maintaining computing devices and related software, and keeping users updated until problems are resolved. Requires a high school diploma or GED and less than 2 years of IT support or related experience; intermediate Microsoft Office proficiency expected. 100% on site at the Johns Hopkins Hospital Wolfe St. campus, Monday-Friday, normally 8:30 AM-5:00 PM with some flexibility. Pay is not published; the posting says salary is discussed at screening. Posted 12/03/2026.",
-    "fit": {
-      "level": 5,
-      "skills": 4,
-      "location": 5,
-      "barrier": 5,
-      "employer": 5
-    },
-    "fitNotes": {
-      "level": "Diploma minimum and under 2 years of support experience - a true first IT job.",
-      "skills": "Your networking fundamentals, Microsoft Office skills and technical documentation fit hardware and software troubleshooting.",
-      "location": "East Baltimore - core commute.",
-      "barrier": "No clearance or certification required.",
-      "employer": "Large academic health system with a big internal IT organization and room to move up."
-    },
-    "intel": {
-      "size": null,
-      "hq": "Baltimore, MD",
-      "remotePolicy": "100% on site, Monday-Friday day shift",
-      "news": "Posted 12/03/2026",
-      "magnet": "Johns Hopkins Medicine IT - tuition assistance and internal career paths"
-    },
-    "postedDate": "2026-12-03",
-    "posted": "2026-12-03",
-    "lastVerified": "2026-12-04",
-    "id": 2
-  },
-  {
     "score": 80,
     "title": "Business Intelligence Analyst",
     "company": "Brown Advisory",
@@ -132,7 +87,7 @@
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
     "lastVerified": "2026-12-04",
-    "id": 3
+    "id": 2
   },
   {
     "score": 80,
@@ -177,6 +132,51 @@
     "postedDate": "2026-11-17",
     "posted": "2026-11-17",
     "lastVerified": "2026-12-04",
+    "id": 3
+  },
+  {
+    "score": 76,
+    "title": "IT Service Desk Analyst I",
+    "company": "GBMC HealthCare",
+    "market": "MD",
+    "city": "Towson, MD",
+    "salary": "$54,214.40 - $84,032.31/yr",
+    "payMin": 54214,
+    "payMax": 84032,
+    "employmentType": "Full Time",
+    "roleType": "Help Desk",
+    "sector": "Commercial",
+    "priority": "Medium",
+    "url": "https://gbmc.wd1.myworkdayjobs.com/GBMC/job/GBMC-Hospital/IT-Service-Desk-Analyst-I_JR108366",
+    "reqId": "JR108366",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Tier 1 hospital IT service desk role under direct supervision - phone, email and remote support, ticket logging, routing and escalation, Windows/Office/Active Directory troubleshooting, imaging and limited desk-side hardware support, plus support documentation and inventory. Requires a high school diploma and 1 year of experience in a technical support call center setting; CompTIA A+, ITIL or HDI are preferred, not required. The service desk runs 24/7, so expect occasional evening, night, weekend or holiday flexing and on-call desktop support, and you need your own transportation for remote sites. On site at the Towson hospital campus. Posted 12/04/2026.",
+    "fit": {
+      "level": 3,
+      "skills": 4,
+      "location": 5,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Level I title, but it asks for 1 year of call-center technical support experience.",
+      "skills": "Your networking fundamentals, Microsoft Office and technical documentation background map to Tier 1 troubleshooting and ticket work.",
+      "location": "Towson - core commute.",
+      "barrier": "No clearance or certification required; A+/ITIL/HDI are preferred only.",
+      "employer": "Major Baltimore County hospital system with an in-house IT service desk."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Towson, MD",
+      "remotePolicy": "On site; 24/7 desk with on-call rotation",
+      "news": "Posted 12/04/2026",
+      "magnet": "Hospital IT entry point with Level I to II progression"
+    },
+    "postedDate": "2026-12-04",
+    "posted": "2026-12-04",
+    "lastVerified": "2026-12-07",
     "id": 4
   },
   {
@@ -225,6 +225,51 @@
     "id": 5
   },
   {
+    "score": 74,
+    "title": "IT Support Associate",
+    "company": "University of Maryland, College Park",
+    "market": "MD",
+    "city": "College Park, MD",
+    "salary": "$56,773 - $68,128/yr",
+    "payMin": 56773,
+    "payMax": 68128,
+    "employmentType": "Full Time",
+    "roleType": "IT Support",
+    "sector": "Government",
+    "priority": "Medium",
+    "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/IT-Support-Associate_JR105571",
+    "reqId": "JR105571",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Junior-level desk-side IT support for the Office of the Vice President for Research - in-person second-tier troubleshooting of Windows 11 and macOS workstations, laptops, printers and A/V equipment for faculty and staff across campus. Minimum is two years of hardware/software experience (one in user support), but college credit substitutes year-for-year (30 credits = 1 year), so your bachelor's degree meets it. On site at College Park, a reach commute of about 60-75 minutes. Posted 12/04/2026, closes 12/19/2026.",
+    "fit": {
+      "level": 4,
+      "skills": 4,
+      "location": 3,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Junior-level role whose experience minimum can be met with college credit.",
+      "skills": "Your networking and hardware/software fundamentals fit desk-side troubleshooting; A/V and higher-ed IT experience are preferences only.",
+      "location": "College Park - reach commute of about 60-75 minutes.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Flagship state university with strong benefits including tuition remission."
+    },
+    "intel": {
+      "size": null,
+      "hq": "College Park, MD",
+      "remotePolicy": "On site",
+      "news": "Posted 12/04/2026, closes 12/19/2026",
+      "magnet": "State university benefits including tuition remission"
+    },
+    "postedDate": "2026-12-04",
+    "posted": "2026-12-04",
+    "lastVerified": "2026-12-07",
+    "id": 6
+  },
+  {
     "score": 72,
     "title": "Systems Analyst (Emerging Technologies & AI)",
     "company": "Mercy Medical Center",
@@ -267,7 +312,7 @@
     "postedDate": "2026-11-30",
     "posted": "2026-11-30",
     "lastVerified": "2026-12-04",
-    "id": 6
+    "id": 7
   },
   {
     "score": 71,
@@ -312,7 +357,7 @@
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
     "lastVerified": "2026-12-04",
-    "id": 7
+    "id": 8
   },
   {
     "market": "MD",
@@ -357,6 +402,6 @@
       "news": "Posted 11/12/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 8
+    "id": 9
   }
 ]
