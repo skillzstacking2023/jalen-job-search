@@ -41,7 +41,7 @@
     },
     "postedDate": "2026-11-19",
     "posted": "2026-11-19",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-08",
     "id": 1
   },
   {
@@ -86,7 +86,7 @@
     },
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-08",
     "id": 2
   },
   {
@@ -131,8 +131,52 @@
     },
     "postedDate": "2026-11-17",
     "posted": "2026-11-17",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-08",
     "id": 3
+  },
+  {
+    "score": 78,
+    "title": "Production Programmer - Entry Level SQL Developer",
+    "company": "DataLab USA",
+    "market": "MD",
+    "city": "Germantown, MD",
+    "salary": "$65,000 - $75,000/yr",
+    "payMin": 65000,
+    "payMax": 75000,
+    "employmentType": "Full Time",
+    "roleType": "Junior Developer",
+    "sector": "Commercial",
+    "priority": "Medium",
+    "url": "https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Explicitly entry-level role, listed by the employer under Students/Recent Graduates - Entry Level Positions. Marketing Technology team work: monitor and QC existing ETL and data-warehouse processes, run existing SQL scripts to refresh the warehouse and generate client reports, review data-quality reports and keep process documentation current. Requires a bachelor's degree in Computer Science (an Information Systems degree is close but not named) and SQL knowledge; work experience is only a plus. Hybrid. Germantown is a reach commute from Central Maryland, roughly 55-65 minutes each way on office days. Posted 11/24/2026.",
+    "fit": {
+      "level": 5,
+      "skills": 5,
+      "location": 3,
+      "barrier": 5,
+      "employer": 3
+    },
+    "fitNotes": {
+      "level": "Labeled entry level and filed under recent graduates; no years of experience required.",
+      "skills": "Built around SQL, data QC and documentation - a direct match for your SQL and database skills.",
+      "location": "Germantown, hybrid - reach commute, about an hour each way on office days.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Small private database-marketing and analytics firm; stable entry-level pipeline but limited brand recognition."
+    },
+    "intel": {
+      "size": "Small to mid-size private firm",
+      "hq": "Germantown, MD",
+      "remotePolicy": "Hybrid",
+      "news": "Posted 11/24/2026",
+      "magnet": "Runs a dedicated recent-graduate hiring track"
+    },
+    "postedDate": "2026-11-24",
+    "posted": "2026-11-24",
+    "lastVerified": "2026-12-08",
+    "id": 4
   },
   {
     "score": 76,
@@ -177,7 +221,7 @@
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
     "lastVerified": "2026-12-07",
-    "id": 4
+    "id": 5
   },
   {
     "score": 74,
@@ -221,8 +265,8 @@
     },
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
-    "lastVerified": "2026-12-04",
-    "id": 5
+    "lastVerified": "2026-12-08",
+    "id": 6
   },
   {
     "score": 74,
@@ -267,7 +311,7 @@
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
     "lastVerified": "2026-12-07",
-    "id": 6
+    "id": 7
   },
   {
     "score": 72,
@@ -311,8 +355,8 @@
     },
     "postedDate": "2026-11-30",
     "posted": "2026-11-30",
-    "lastVerified": "2026-12-04",
-    "id": 7
+    "lastVerified": "2026-12-08",
+    "id": 8
   },
   {
     "score": 71,
@@ -356,8 +400,8 @@
     },
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
-    "lastVerified": "2026-12-04",
-    "id": 8
+    "lastVerified": "2026-12-08",
+    "id": 9
   },
   {
     "market": "MD",
@@ -373,7 +417,7 @@
     "clearance": "Eligible/Sponsor",
     "certRequired": false,
     "certNote": "",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-08",
     "score": 66,
     "title": "2027 Graduate - Mission Modeling, Simulation & Software Engineer",
     "url": "https://careers.jhuapl.edu/new-grads/jobs/60029",
@@ -402,6 +446,50 @@
       "news": "Posted 11/12/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 9
+    "id": 10
+  },
+  {
+    "score": 64,
+    "title": "Information Security Analyst 1236",
+    "company": "DataLab USA",
+    "market": "MD",
+    "city": "Germantown, MD",
+    "salary": "Not published",
+    "payMin": null,
+    "payMax": null,
+    "employmentType": "Full Time",
+    "roleType": "Cybersecurity",
+    "sector": "Commercial",
+    "priority": "Stretch",
+    "url": "https://jobs.lever.co/datalabusa/4e05ab46-4868-4612-83d3-bc4a8f3708a0",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "Network+, Security+, MCSA or MCSE listed as relevant certifications (not stated as required)",
+    "notes": "Information security role on the IT team - administering and troubleshooting network security tools, patching, vulnerability and penetration testing, SIEM response, firewall and perimeter security, remote user support and compliance work (HIPAA, NIST, ISO, CMMC). Minimum is a bachelor's degree in an IT or IS major OR 3 years of IT experience, so your degree meets the bar, but the duties and the preferred certifications and monitoring/ticketing experience make this a stretch for a new graduate. Pay not published. Hybrid; Germantown is a reach commute, roughly 55-65 minutes each way. Posted 12/03/2026.",
+    "fit": {
+      "level": 3,
+      "skills": 3,
+      "location": 3,
+      "barrier": 4,
+      "employer": 3
+    },
+    "fitNotes": {
+      "level": "Degree meets the minimum, but the duties read above a typical first job.",
+      "skills": "Your security and networking fundamentals fit; hands-on SIEM, firewall and pen-testing experience is the gap.",
+      "location": "Germantown, hybrid - reach commute, about an hour each way on office days.",
+      "barrier": "No clearance; certifications are listed as relevant rather than required.",
+      "employer": "Small private analytics firm handling client data under HIPAA and similar standards."
+    },
+    "intel": {
+      "size": "Small to mid-size private firm",
+      "hq": "Germantown, MD",
+      "remotePolicy": "Hybrid",
+      "news": "Posted 12/03/2026",
+      "magnet": "Security role at a data company subject to HIPAA and CMMC"
+    },
+    "postedDate": "2026-12-03",
+    "posted": "2026-12-03",
+    "lastVerified": "2026-12-08",
+    "id": 11
   }
 ]
