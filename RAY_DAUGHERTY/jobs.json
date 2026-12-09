@@ -179,6 +179,50 @@
     "id": 4
   },
   {
+    "score": 78,
+    "title": "Programmer Analyst - Marketing Analytics (entry-level data scientist)",
+    "company": "DataLab USA",
+    "market": "MD",
+    "city": "Germantown, MD",
+    "salary": "$65,000 - $75,000/yr",
+    "payMin": 65000,
+    "payMax": 75000,
+    "employmentType": "Full Time",
+    "roleType": "Data Analyst",
+    "sector": "Commercial",
+    "priority": "Medium",
+    "url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Explicitly entry-level role, filed by the employer under Students/Recent Graduates - Entry Level Positions. Marketing Analytics team work: run and QC campaign production code and client reports, automate existing production code, help build ad-hoc reports and document work for QC. Requires a bachelor's degree in Computer Science, Applied Math, Statistics, Data Science, Marketing Analytics or a similar field (an Information Systems degree is close but not named); work experience is only a plus and the posting says you will learn SQL, Tableau and scheduling tools on the job. Hybrid. Germantown is a reach commute from Central Maryland, roughly 55-65 minutes each way on office days. No visa sponsorship. Background check and drug test. Posted 12/08/2026.",
+    "fit": {
+      "level": 5,
+      "skills": 4,
+      "location": 3,
+      "barrier": 5,
+      "employer": 3
+    },
+    "fitNotes": {
+      "level": "Labeled entry level and filed under recent graduates; no years of experience required.",
+      "skills": "Reporting, QC and code automation fit your SQL and documentation skills; the degree list leans toward math and computer science.",
+      "location": "Germantown, hybrid - reach commute, about an hour each way on office days.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Small private database-marketing and analytics firm; stable entry-level pipeline but limited brand recognition."
+    },
+    "intel": {
+      "size": "Small to mid-size private firm",
+      "hq": "Germantown, MD",
+      "remotePolicy": "Hybrid",
+      "news": "Posted 12/08/2026",
+      "magnet": "Runs a dedicated recent-graduate hiring track"
+    },
+    "postedDate": "2026-12-08",
+    "posted": "2026-12-08",
+    "lastVerified": "2026-12-09",
+    "id": 5
+  },
+  {
     "score": 76,
     "title": "IT Service Desk Analyst I",
     "company": "GBMC HealthCare",
@@ -221,7 +265,97 @@
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
     "lastVerified": "2026-12-07",
-    "id": 5
+    "id": 6
+  },
+  {
+    "score": 76,
+    "title": "Cyber Risk Analyst",
+    "company": "Leidos",
+    "market": "MD",
+    "city": "Gaithersburg, MD",
+    "salary": "$59,600 - $108,100/yr",
+    "payMin": 59600,
+    "payMax": 108100,
+    "employmentType": "Full Time",
+    "roleType": "Cybersecurity",
+    "sector": "Federal",
+    "priority": "Medium",
+    "url": "https://careers.leidos.com/jobs/18407064-cyber-risk-analyst",
+    "reqId": "R-00195471",
+    "clearance": "Eligible/Sponsor",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Federal-contractor cybersecurity analyst role on a civilian program - vulnerability assessments and security scans, documenting findings under the NIST Risk Management Framework, continuous monitoring across cloud environments, and reviewing audit logs. Basic qualifications are a bachelor's in Cybersecurity, IT, Computer Science or a related field with relevant hands-on experience; no minimum years are stated. Must be able to obtain and maintain a Public Trust - you do not need one today. Security certifications are preferred, not required. Hybrid remote; must live within commuting distance of Gaithersburg, a reach commute of roughly 50-70 minutes on office days. Posted 12/08/2026.",
+    "fit": {
+      "level": 4,
+      "skills": 4,
+      "location": 3,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "No years of experience stated, but the posting asks for some hands-on security experience alongside the degree.",
+      "skills": "Your information security fundamentals and documentation skills match RMF assessment and scan-review work.",
+      "location": "Gaithersburg, hybrid - reach commute of about an hour on office days.",
+      "barrier": "Public Trust only, obtained after hire; certifications are preferred, not required.",
+      "employer": "Large federal IT contractor with a deep Maryland bench."
+    },
+    "intel": {
+      "size": "About 50,000 employees",
+      "hq": "Reston, VA",
+      "remotePolicy": "Hybrid remote",
+      "news": "Posted 12/08/2026",
+      "magnet": "Public Trust role - no prior clearance needed"
+    },
+    "postedDate": "2026-12-08",
+    "posted": "2026-12-08",
+    "lastVerified": "2026-12-09",
+    "id": 7
+  },
+  {
+    "score": 75,
+    "title": "Geographic Information System Specialist I",
+    "company": "Baltimore County",
+    "market": "MD",
+    "city": "Towson, MD",
+    "salary": "$53,189 - $60,729/yr",
+    "payMin": 53189,
+    "payMax": 60729,
+    "employmentType": "Full Time",
+    "roleType": "Data Analyst",
+    "sector": "Government",
+    "priority": "Medium",
+    "url": "https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0/geographic-information-system-specialist-i",
+    "reqId": "03.350 12-2026 OIT",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Level I county role in the Office of Information Technology - under close supervision, supports GIS database development and maintenance, QA/QC testing of geodatabases, SQL analysis of geodatabases and related databases, GIS application test plans, Python model building and metadata. Requires a bachelor's in Geography, GIS, Cartography or a related field; no experience required. An Information Systems degree is not on the list, so expect the county to judge whether it counts as related - transcripts must be attached with the application. Merit position, 35 hours a week; the eligible list may also fill future county vacancies. On site in Towson. Opened 12/08/2026.",
+    "fit": {
+      "level": 5,
+      "skills": 4,
+      "location": 5,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Level I, close supervision, degree with no experience required.",
+      "skills": "SQL database analysis, testing and documentation match your database skills; GIS tools would be new.",
+      "location": "Towson - core commute.",
+      "barrier": "No clearance or certification; the degree-field requirement is the main hurdle.",
+      "employer": "County government with merit-system stability and benefits."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Towson, MD",
+      "remotePolicy": "On site",
+      "news": "Opened 12/08/2026",
+      "magnet": "Eligible list can fill future county IT vacancies"
+    },
+    "postedDate": "2026-12-08",
+    "posted": "2026-12-08",
+    "lastVerified": "2026-12-09",
+    "id": 8
   },
   {
     "score": 74,
@@ -266,7 +400,7 @@
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
     "lastVerified": "2026-12-08",
-    "id": 6
+    "id": 9
   },
   {
     "score": 74,
@@ -311,7 +445,7 @@
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
     "lastVerified": "2026-12-07",
-    "id": 7
+    "id": 10
   },
   {
     "score": 72,
@@ -356,7 +490,7 @@
     "postedDate": "2026-11-30",
     "posted": "2026-11-30",
     "lastVerified": "2026-12-08",
-    "id": 8
+    "id": 11
   },
   {
     "score": 71,
@@ -401,7 +535,7 @@
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
     "lastVerified": "2026-12-08",
-    "id": 9
+    "id": 12
   },
   {
     "market": "MD",
@@ -446,7 +580,7 @@
       "news": "Posted 11/12/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 10
+    "id": 13
   },
   {
     "score": 64,
@@ -490,6 +624,6 @@
     "postedDate": "2026-12-03",
     "posted": "2026-12-03",
     "lastVerified": "2026-12-08",
-    "id": 11
+    "id": 14
   }
 ]
