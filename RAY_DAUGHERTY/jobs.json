@@ -354,7 +354,7 @@
     },
     "postedDate": "2026-12-08",
     "posted": "2026-12-08",
-    "lastVerified": "2026-12-09",
+    "lastVerified": "2026-12-10",
     "id": 8
   },
   {
@@ -545,6 +545,51 @@
     "payMin": 85000,
     "payMax": 165000,
     "employmentType": "Full Time",
+    "roleType": "Data Analyst",
+    "sector": "Commercial",
+    "priority": "Stretch",
+    "clearance": "Eligible/Sponsor",
+    "certRequired": false,
+    "certNote": "",
+    "lastVerified": "2026-12-10",
+    "score": 67,
+    "title": "2027 Graduate - Mission Modeling Analyst",
+    "url": "https://careers.jhuapl.edu/new-grads/jobs/61041",
+    "reqId": "61041",
+    "posted": "2026-11-30",
+    "postedDate": "2026-11-30",
+    "notes": "New-graduate analyst role in the Advanced Mission Modeling and AI Group (National Security Analysis Department) - under guidance of experienced colleagues, prepare data, run analyses with programming and quantitative methods (Python, modeling and simulation, design of experiments), check assumptions, and present findings in written products, visualizations and briefings. Minimum is a bachelor's in engineering, math, physics, computer science, data science, operations research or a closely related technical field by the start date, plus foundational programming or computational analysis experience from coursework, projects or internships. Must be able to obtain an Interim Secret by the start date and ultimately TS/SCI (APL sponsors). Laurel is a reach commute of about 45-75 minutes. Posted 11/30/2026 for 2027 graduates - confirm in your application that a 2026 graduate is eligible.",
+    "fit": {
+      "level": 4,
+      "skills": 3,
+      "location": 3,
+      "barrier": 4,
+      "employer": 5
+    },
+    "fitNotes": {
+      "level": "Explicit new-graduate role; labeled for 2027 graduates, so confirm eligibility.",
+      "skills": "Your data analysis and documentation fit; the role leans on Python and quantitative modeling, and an IS degree is a related field rather than a named one.",
+      "location": "Laurel - reach commute of about 45-75 minutes.",
+      "barrier": "Clearance eligibility only - APL sponsors it.",
+      "employer": "Large university-affiliated defense research lab."
+    },
+    "intel": {
+      "size": "About 9,000 employees",
+      "hq": "Laurel, MD",
+      "remotePolicy": "On site",
+      "news": "Posted 11/30/2026",
+      "magnet": "Sponsors clearances; hires new grads every year"
+    },
+    "id": 13
+  },
+  {
+    "market": "MD",
+    "city": "Laurel, MD",
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "salary": "$85,000 - $165,000/yr",
+    "payMin": 85000,
+    "payMax": 165000,
+    "employmentType": "Full Time",
     "roleType": "Junior Developer",
     "sector": "Commercial",
     "priority": "Stretch",
@@ -580,7 +625,7 @@
       "news": "Posted 11/12/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 13
+    "id": 14
   },
   {
     "score": 64,
@@ -624,6 +669,6 @@
     "postedDate": "2026-12-03",
     "posted": "2026-12-03",
     "lastVerified": "2026-12-08",
-    "id": 14
+    "id": 15
   }
 ]
