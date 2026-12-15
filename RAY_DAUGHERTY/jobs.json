@@ -85,7 +85,7 @@
     },
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
-    "lastVerified": "2026-12-11",
+    "lastVerified": "2026-12-15",
     "reqId": "5308152007",
     "id": 2
   },
@@ -130,7 +130,7 @@
     },
     "postedDate": "2026-12-01",
     "posted": "2026-12-01",
-    "lastVerified": "2026-12-11",
+    "lastVerified": "2026-12-15",
     "reqId": "5310840007",
     "id": 3
   },
@@ -330,7 +330,7 @@
     "clearance": "None",
     "certRequired": false,
     "certNote": "",
-    "notes": "Tier 1 hospital IT service desk role under direct supervision - phone, email and remote support, ticket logging, routing and escalation, Windows/Office/Active Directory troubleshooting, imaging and limited desk-side hardware support, plus support documentation and inventory. Requires a high school diploma and 1 year of experience in a technical support call center setting; CompTIA A+, ITIL or HDI are preferred, not required. The service desk runs 24/7, so expect occasional evening, night, weekend or holiday flexing and on-call desktop support, and you need your own transportation for remote sites. On site at the Towson hospital campus. Posted 12/04/2026.",
+    "notes": "Evening shift, 4 PM to 12 AM Monday-Friday (now stated in the posting title) - Tier 1 hospital IT service desk role under direct supervision - phone, email and remote support, ticket logging, routing and escalation, Windows/Office/Active Directory troubleshooting, imaging and limited desk-side hardware support, plus support documentation and inventory. Requires a high school diploma and 1 year of experience in a technical support call center setting; CompTIA A+, ITIL or HDI are preferred, not required. The service desk runs 24/7, so expect occasional evening, night, weekend or holiday flexing and on-call desktop support, and you need your own transportation for remote sites. On site at the Towson hospital campus. Posted 12/07/2026.",
     "fit": {
       "level": 3,
       "skills": 4,
@@ -348,14 +348,59 @@
     "intel": {
       "size": null,
       "hq": "Towson, MD",
-      "remotePolicy": "On site; 24/7 desk with on-call rotation",
-      "news": "Posted 12/04/2026",
+      "remotePolicy": "On site, 4 PM - 12 AM Mon-Fri; 24/7 desk with on-call rotation",
+      "news": "Posted 12/07/2026",
       "magnet": "Hospital IT entry point with Level I to II progression"
+    },
+    "postedDate": "2026-12-07",
+    "posted": "2026-12-07",
+    "lastVerified": "2026-12-15",
+    "id": 8
+  },
+  {
+    "score": 76,
+    "title": "Business Intelligence Analyst",
+    "company": "Johns Hopkins Health Plans",
+    "market": "MD",
+    "city": "Hanover, MD",
+    "salary": "$33.91 - $59.36/hr",
+    "payMin": 70533,
+    "payMax": 123469,
+    "employmentType": "Full Time",
+    "roleType": "Data Analyst",
+    "sector": "Commercial",
+    "priority": "Medium",
+    "url": "https://jobs.hopkinsmedicine.org/job/105186/business-intelligence-analyst-information-technology-us-md-hanover-johns-hopkins-health-plans/",
+    "reqId": "685484",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Builds and maintains dashboards, reports and reusable datasets with SQL, Databricks SQL and Power BI, and turns business requirements into reporting for a health insurer. Management of information systems is a named degree. Bachelor's required; 2 years in healthcare technology, analytics, software or data management is listed as highly preferred, not required. Asks for proficiency in Databricks SQL, so be ready to show SQL projects. US citizenship required because of a government contract. The posting does not state a remote or hybrid schedule - ask. Posted 12/04/2026.",
+    "fit": {
+      "level": 3,
+      "skills": 4,
+      "location": 5,
+      "barrier": 4,
+      "employer": 5
+    },
+    "fitNotes": {
+      "level": "No hard minimum, but 2 years of experience is highly preferred.",
+      "skills": "Your SQL and database design coursework is the core of the job; Databricks and Power BI would be new tools.",
+      "location": "Hanover - core commute.",
+      "barrier": "US citizenship required; no clearance or certification listed.",
+      "employer": "Part of Johns Hopkins Medicine."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Hanover, MD",
+      "remotePolicy": "Not stated in the posting",
+      "news": "Posted 12/04/2026",
+      "magnet": "Johns Hopkins health insurer with tuition assistance"
     },
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
-    "lastVerified": "2026-12-11",
-    "id": 8
+    "lastVerified": "2026-12-15",
+    "id": 9
   },
   {
     "score": 75,
@@ -400,7 +445,7 @@
     "postedDate": "2026-12-08",
     "posted": "2026-12-08",
     "lastVerified": "2026-12-14",
-    "id": 9
+    "id": 10
   },
   {
     "score": 74,
@@ -445,52 +490,97 @@
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
     "lastVerified": "2026-12-14",
-    "id": 10
+    "id": 11
   },
   {
     "score": 74,
-    "title": "IT Support Associate",
-    "company": "University of Maryland, College Park",
-    "market": "MD",
-    "city": "College Park, MD",
-    "salary": "$56,773 - $68,128/yr",
-    "payMin": 56773,
-    "payMax": 68128,
-    "employmentType": "Full Time",
-    "roleType": "IT Support",
-    "sector": "Government",
+    "title": "Research Data Specialist (BSPH-Epidemiology)",
+    "company": "Johns Hopkins University",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$20.25 - $36.25/hr",
+    "payMin": 42120,
+    "payMax": 75400,
+    "employmentType": "Part Time",
+    "roleType": "Data Analyst",
+    "sector": "Commercial",
     "priority": "Medium",
-    "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/IT-Support-Associate_JR105571",
-    "reqId": "JR105571",
+    "url": "https://hiring.jhu.edu/careers/job/1133917388838",
+    "reqId": "123376",
     "clearance": "None",
     "certRequired": false,
     "certNote": "",
-    "notes": "Junior-level desk-side IT support for the Office of the Vice President for Research - in-person second-tier troubleshooting of Windows 11 and macOS workstations, laptops, printers and A/V equipment for faculty and staff across campus. Minimum is two years of hardware/software experience (one in user support), but college credit substitutes year-for-year (30 credits = 1 year), so your bachelor's degree meets it. On site at College Park, a reach commute of about 60-75 minutes. Posted 12/04/2026, closes 12/19/2026.",
+    "notes": "Part-time, casual/on-call data role - hours vary, up to 27 per week, so annual pay would be well below a full-time equivalent. Builds and cleans datasets, checks the database, and produces tables, graphs and data reports using Stata, R or Python. Minimum is an associate degree and 2 years of related experience, but the posting lets additional education substitute, so your bachelor's degree can count toward it under the JHU equivalency formula. Skill levels are listed as Awareness, including database querying and data visualization. Location is listed as Remote - confirm with the recruiter, since the job page header is marked on-site. Posted 12/11/2026.",
     "fit": {
       "level": 4,
       "skills": 4,
-      "location": 3,
+      "location": 5,
       "barrier": 5,
       "employer": 4
     },
     "fitNotes": {
-      "level": "Junior-level role whose experience minimum can be met with college credit.",
-      "skills": "Your networking and hardware/software fundamentals fit desk-side troubleshooting; A/V and higher-ed IT experience are preferences only.",
-      "location": "College Park - reach commute of about 60-75 minutes.",
+      "level": "Associate-level minimum that extra education can help meet.",
+      "skills": "Your SQL and database work fits the querying and data-cleaning duties; Stata or R may be new.",
+      "location": "Listed as remote.",
       "barrier": "No clearance or certification required.",
-      "employer": "Flagship state university with strong benefits including tuition remission."
+      "employer": "Major research university; casual status may mean limited benefits."
     },
     "intel": {
       "size": null,
-      "hq": "College Park, MD",
-      "remotePolicy": "On site",
-      "news": "Posted 12/04/2026, closes 12/19/2026",
-      "magnet": "State university benefits including tuition remission"
+      "hq": "Baltimore, MD",
+      "remotePolicy": "Listed as Remote",
+      "news": "Posted 12/11/2026",
+      "magnet": "Public health research data experience"
     },
-    "postedDate": "2026-12-04",
-    "posted": "2026-12-04",
-    "lastVerified": "2026-12-11",
-    "id": 11
+    "postedDate": "2026-12-11",
+    "posted": "2026-12-11",
+    "lastVerified": "2026-12-15",
+    "id": 12
+  },
+  {
+    "score": 73,
+    "title": "Security Operations Analyst - Baltimore City Information Technology",
+    "company": "City of Baltimore",
+    "market": "MD",
+    "city": "Baltimore, MD",
+    "salary": "$78,588 - $125,740/yr (hiring salary $78,588)",
+    "payMin": 78588,
+    "payMax": 125740,
+    "employmentType": "Full Time",
+    "roleType": "Cybersecurity",
+    "sector": "Government",
+    "priority": "Medium",
+    "url": "https://baltimorecity.wd1.myworkdayjobs.com/External/job/401-E-Fayette-St/Security-Operations-Analyst---Baltimore-City-Information-Technology_R0021109",
+    "reqId": "R0021109",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "IT specialist role in the city's information technology agency. The published duties are broad - technical support, network and system maintenance, help desk requests, database queries and reports - with little detail on the security work itself. Requires a Bachelor of Science and 1 year of related IT experience; an equivalent combination of education and experience is accepted, and technical credentials can replace 6 months. Spell out coursework and projects in detail, because the city rates applications on what is written. Six-month probation and a background check. Posted 12/14/2026, closes 12/29/2026 (deadline is 12:00 AM that day, so submit by 12/28).",
+    "fit": {
+      "level": 3,
+      "skills": 4,
+      "location": 5,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Asks for 1 year of related IT experience, with equivalents accepted.",
+      "skills": "Your database, networking and information security fundamentals line up with the listed knowledge areas.",
+      "location": "Downtown Baltimore - core commute.",
+      "barrier": "Background check only; PMP or CISM are preferred, not required.",
+      "employer": "City government IT agency."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Baltimore, MD",
+      "remotePolicy": "Not stated in the posting",
+      "news": "Posted 12/14/2026, closes 12/29/2026",
+      "magnet": "City benefits and a security operations entry point"
+    },
+    "postedDate": "2026-12-14",
+    "posted": "2026-12-14",
+    "lastVerified": "2026-12-15",
+    "id": 13
   },
   {
     "score": 72,
@@ -535,7 +625,97 @@
     "postedDate": "2026-11-30",
     "posted": "2026-11-30",
     "lastVerified": "2026-12-14",
-    "id": 12
+    "id": 14
+  },
+  {
+    "score": 72,
+    "title": "2027 Associate Software Systems Engineer - Engineering Knowledge Systems - Linthicum MD",
+    "company": "Northrop Grumman",
+    "market": "MD",
+    "city": "Linthicum, MD",
+    "salary": "$75,000 - $112,500/yr",
+    "payMin": 75000,
+    "payMax": 112500,
+    "employmentType": "Full Time",
+    "roleType": "Junior Developer",
+    "sector": "Federal",
+    "priority": "Medium",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
+    "reqId": "R10264117",
+    "clearance": "Eligible/Sponsor",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Early-career associate role (0-1+ years) building Python and SQL tools that let engineers search technical documents, code and test data with AI. Bachelor's in computer science, data science, computer engineering or a related field. The skills bar is high: strong Python, hands-on use of LLM APIs, Git, automated tests and building small APIs or command-line tools - have a project to show before applying. No clearance needed to start, but you must be a US citizen able to obtain TS/SCI. Posted 12/14/2026; the listing shows an end date of 12/19/2026, so apply this week.",
+    "fit": {
+      "level": 5,
+      "skills": 3,
+      "location": 5,
+      "barrier": 4,
+      "employer": 5
+    },
+    "fitNotes": {
+      "level": "2027 associate program asking for 0-1+ years.",
+      "skills": "Your SQL and Java help, but strong Python and LLM project experience are required.",
+      "location": "Linthicum - core commute.",
+      "barrier": "TS/SCI must be obtainable; not required to start.",
+      "employer": "Major defense employer with an early-career track."
+    },
+    "intel": {
+      "size": "Large defense contractor",
+      "hq": "Falls Church, VA",
+      "remotePolicy": "Not stated in the posting",
+      "news": "Posted 12/14/2026, listing ends 12/19/2026",
+      "magnet": "Clearance not required to start"
+    },
+    "postedDate": "2026-12-14",
+    "posted": "2026-12-14",
+    "lastVerified": "2026-12-15",
+    "id": 15
+  },
+  {
+    "score": 70,
+    "title": "Security Operations Specialist, IT Specialist I - Baltimore City Department of Information & Technology",
+    "company": "City of Baltimore",
+    "market": "MD",
+    "city": "Baltimore, MD",
+    "salary": "$73,897 - $118,515/yr",
+    "payMin": 73897,
+    "payMax": 118515,
+    "employmentType": "Full Time",
+    "roleType": "IT Specialist",
+    "sector": "Government",
+    "priority": "Medium",
+    "url": "https://baltimorecity.wd1.myworkdayjobs.com/External/job/401-E-Fayette-St/Security-Operations-Specialist--IT-Specialist-I---Baltimore-City-Department-of-Information---Technology_R0021110",
+    "reqId": "R0021110",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Level I IT specialist in the city's information technology agency - user and network support, help desk requests, system testing and maintenance, database queries and reports. Minimum is an associate degree plus 2 years of computer support, applications analysis or data security experience, but an equivalent combination of education and experience is accepted. Your bachelor's degree goes beyond the associate requirement; whether it covers the full 2 years is the city's call, so treat this as a reasonable try rather than a sure match. Background check and a financial disclosure form are required. Posted 12/10/2026, closes 12/25/2026 (deadline is 12:00 AM that day, so submit by 12/24).",
+    "fit": {
+      "level": 3,
+      "skills": 4,
+      "location": 5,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Level I title; the 2-year minimum can be met by an equivalent mix of education and experience.",
+      "skills": "Support, networking and database query duties match your coursework.",
+      "location": "Downtown Baltimore - core commute.",
+      "barrier": "Background check and financial disclosure; no certification required.",
+      "employer": "City government IT agency."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Baltimore, MD",
+      "remotePolicy": "Not stated in the posting",
+      "news": "Posted 12/10/2026, closes 12/25/2026",
+      "magnet": "Level I entry to city IT"
+    },
+    "postedDate": "2026-12-10",
+    "posted": "2026-12-10",
+    "lastVerified": "2026-12-15",
+    "id": 16
   },
   {
     "market": "MD",
@@ -580,7 +760,7 @@
       "news": "Posted 11/30/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 13
+    "id": 17
   },
   {
     "score": 64,
@@ -624,6 +804,51 @@
     "postedDate": "2026-12-03",
     "posted": "2026-12-03",
     "lastVerified": "2026-12-14",
-    "id": 14
+    "id": 18
+  },
+  {
+    "score": 64,
+    "title": "Research Assistant (International Health)",
+    "company": "Johns Hopkins University",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$17.65 - $31.05/hr",
+    "payMin": 36712,
+    "payMax": 64584,
+    "employmentType": "PRN",
+    "roleType": "Data Analyst",
+    "sector": "Commercial",
+    "priority": "Stretch",
+    "url": "https://hiring.jhu.edu/careers/job/1133916778461",
+    "reqId": "122999",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Casual/on-call role with varying days and hours, so treat it as supplemental income and portfolio experience. Road-safety data project: run reports, clean data, build an interactive data visualization platform, and help develop an AI model that estimates vehicle speed. Requires only a bachelor's degree in a related field with no minimum years; Python and AI project experience are preferred. The AI work is the stretch. Remote. Posted 11/23/2026.",
+    "fit": {
+      "level": 4,
+      "skills": 3,
+      "location": 5,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Bachelor's degree minimum with no years of experience listed.",
+      "skills": "Data cleaning, reporting and visualization fit; the AI algorithm work goes past your current skills.",
+      "location": "Remote.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Major research university; casual status may mean limited benefits."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Baltimore, MD",
+      "remotePolicy": "Remote",
+      "news": "Posted 11/23/2026",
+      "magnet": "Data visualization portfolio project"
+    },
+    "postedDate": "2026-11-23",
+    "posted": "2026-11-23",
+    "lastVerified": "2026-12-15",
+    "id": 19
   }
 ]
