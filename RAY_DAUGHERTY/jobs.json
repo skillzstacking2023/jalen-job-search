@@ -1,5 +1,50 @@
 [
   {
+    "score": 86,
+    "title": "Associate Triage Analyst",
+    "company": "Huntress",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$65,000 - $70,000/yr plus bonus and equity",
+    "payMin": 65000,
+    "payMax": 70000,
+    "employmentType": "Full Time",
+    "roleType": "Cybersecurity",
+    "sector": "Commercial",
+    "priority": "High",
+    "url": "https://job-boards.greenhouse.io/huntress/jobs/8224017003",
+    "reqId": "8224017003",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Entry-level security operations role built as a training ground - review incoming security signals against playbooks, dismiss the benign ones, tag and escalate real threats with clear tickets, shadow senior analysts and work through a structured learning program. Asks for 0-2 years in IT or cybersecurity, or equivalent skills from internships, bootcamps or self-directed learning, plus a basic grasp of Windows/Mac, IPs, DNS, HTTP and security terms. Security+ or Network+ is a plus, not required. 100% remote in the US. The work feeds a 24/7 operations center, so ask about shift hours. Posted 12/15/2026.",
+    "fit": {
+      "level": 5,
+      "skills": 4,
+      "location": 5,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "0-2 years, with coursework-style and self-directed learning accepted in place of work experience.",
+      "skills": "Your networking and information security fundamentals and technical documentation match the stated basics.",
+      "location": "100% remote in the US.",
+      "barrier": "No clearance; entry-level certifications are a plus only.",
+      "employer": "Remote-first security company with an in-house operations center and a structured learning track."
+    },
+    "intel": {
+      "size": null,
+      "hq": null,
+      "remotePolicy": "100% remote since 2015",
+      "news": "Posted 12/15/2026",
+      "magnet": "Structured path into security analysis"
+    },
+    "postedDate": "2026-12-15",
+    "posted": "2026-12-15",
+    "lastVerified": "2026-12-16",
+    "id": 1
+  },
+  {
     "score": 84,
     "title": "Level I Help Desk Technician",
     "company": "Mercy Medical Center",
@@ -42,7 +87,7 @@
     "postedDate": "2026-11-19",
     "posted": "2026-11-19",
     "lastVerified": "2026-12-14",
-    "id": 1
+    "id": 2
   },
   {
     "score": 84,
@@ -87,7 +132,52 @@
     "posted": "2026-11-24",
     "lastVerified": "2026-12-15",
     "reqId": "5308152007",
-    "id": 2
+    "id": 3
+  },
+  {
+    "score": 83,
+    "title": "Product Operations Analyst - Digital Health",
+    "company": "Evio",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$75,000 - $90,000/yr plus variable compensation",
+    "payMin": 75000,
+    "payMax": 90000,
+    "employmentType": "Full Time",
+    "roleType": "Business Analyst",
+    "sector": "Commercial",
+    "priority": "High",
+    "url": "https://job-boards.greenhouse.io/evio/jobs/4760465005",
+    "reqId": "4760465005",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Early-career analyst role supporting digital health software - triage incoming requests, document workflows and release notes, run user acceptance test scenarios, log defects, track launches and keep basic adoption and support reports. Asks for 0-3 years, and projects or internships count. Information systems is a named degree field. Needs Excel and clear writing; SQL, reporting tools and workflow automation are a plus. Fully remote in the US. This is product and process work rather than coding. Posted 12/04/2026.",
+    "fit": {
+      "level": 5,
+      "skills": 4,
+      "location": 5,
+      "barrier": 5,
+      "employer": 3
+    },
+    "fitNotes": {
+      "level": "0-3 years, with projects and internships counted.",
+      "skills": "Information systems is a named degree; your process-improvement, documentation, Excel and SQL background fits the duties.",
+      "location": "Remote, United States.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Smaller pharmacy solutions company owned by health plans, which says processes are still evolving."
+    },
+    "intel": {
+      "size": null,
+      "hq": null,
+      "remotePolicy": "Remote, United States",
+      "news": "Posted 12/04/2026",
+      "magnet": "Owned by a group of Blue Cross Blue Shield and other health plans"
+    },
+    "postedDate": "2026-12-04",
+    "posted": "2026-12-04",
+    "lastVerified": "2026-12-16",
+    "id": 4
   },
   {
     "score": 81,
@@ -132,7 +222,7 @@
     "posted": "2026-12-01",
     "lastVerified": "2026-12-15",
     "reqId": "5310840007",
-    "id": 3
+    "id": 5
   },
   {
     "score": 80,
@@ -177,7 +267,7 @@
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
     "lastVerified": "2026-12-14",
-    "id": 4
+    "id": 6
   },
   {
     "score": 80,
@@ -222,7 +312,52 @@
     "postedDate": "2026-11-17",
     "posted": "2026-11-17",
     "lastVerified": "2026-12-14",
-    "id": 5
+    "id": 7
+  },
+  {
+    "score": 80,
+    "title": "Software Engineer I",
+    "company": "Pathward",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$60,000 - $100,500/yr",
+    "payMin": 60000,
+    "payMax": 100500,
+    "employmentType": "Full Time",
+    "roleType": "Junior Developer",
+    "sector": "Commercial",
+    "priority": "High",
+    "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004",
+    "reqId": "1330",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Level I developer role at a bank that works with financial technology partners - design, build, test and document software, fix defects and security issues, and join sprint planning. Requires a bachelor's in a technical field or equivalent. Up to 2 years in a technical environment is desired and 1 year of development work or a software internship is preferred, not required. Salesforce or Workday exposure is desired only. Listed as remote with no state limits given, so confirm Maryland with the recruiter. Posted 12/08/2026.",
+    "fit": {
+      "level": 4,
+      "skills": 4,
+      "location": 5,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Level I title; experience is desired or preferred, not a minimum.",
+      "skills": "Your Java, SQL and web coursework fits; bring a project or two, since software internship experience is preferred.",
+      "location": "Listed as remote.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Established bank with a remote-friendly technology team."
+    },
+    "intel": {
+      "size": null,
+      "hq": null,
+      "remotePolicy": "Remote, with offices in six states",
+      "news": "Posted 12/08/2026",
+      "magnet": "Encourages applicants who do not meet every listed item"
+    },
+    "postedDate": "2026-12-08",
+    "posted": "2026-12-08",
+    "lastVerified": "2026-12-16",
+    "id": 8
   },
   {
     "score": 78,
@@ -266,7 +401,7 @@
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
     "lastVerified": "2026-12-14",
-    "id": 6
+    "id": 9
   },
   {
     "score": 78,
@@ -310,7 +445,7 @@
     "postedDate": "2026-12-08",
     "posted": "2026-12-08",
     "lastVerified": "2026-12-14",
-    "id": 7
+    "id": 10
   },
   {
     "score": 76,
@@ -355,7 +490,7 @@
     "postedDate": "2026-12-07",
     "posted": "2026-12-07",
     "lastVerified": "2026-12-15",
-    "id": 8
+    "id": 11
   },
   {
     "score": 76,
@@ -400,7 +535,7 @@
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
     "lastVerified": "2026-12-15",
-    "id": 9
+    "id": 12
   },
   {
     "score": 75,
@@ -445,7 +580,7 @@
     "postedDate": "2026-12-08",
     "posted": "2026-12-08",
     "lastVerified": "2026-12-14",
-    "id": 10
+    "id": 13
   },
   {
     "score": 74,
@@ -490,7 +625,7 @@
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
     "lastVerified": "2026-12-14",
-    "id": 11
+    "id": 14
   },
   {
     "score": 74,
@@ -535,7 +670,7 @@
     "postedDate": "2026-12-11",
     "posted": "2026-12-11",
     "lastVerified": "2026-12-15",
-    "id": 12
+    "id": 15
   },
   {
     "score": 73,
@@ -580,7 +715,52 @@
     "postedDate": "2026-12-14",
     "posted": "2026-12-14",
     "lastVerified": "2026-12-15",
-    "id": 13
+    "id": 16
+  },
+  {
+    "score": 73,
+    "title": "Tier 1 Customer Service Representative",
+    "company": "Leidos",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$17.86/hr",
+    "payMin": 37149,
+    "payMax": 37149,
+    "employmentType": "Full Time",
+    "roleType": "Help Desk",
+    "sector": "Federal",
+    "priority": "Medium",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Tier-1-Customer-Service-Representative_R-00199061",
+    "reqId": "R-00199061",
+    "clearance": "Eligible/Sponsor",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Remote Tier 1 service desk for the federal health insurance marketplace systems - password resets, account unlocks, logging and routing tickets in ServiceNow, and answering phone and email inquiries. Requires a GED or higher, 1 year of customer service experience using multiple systems, and 40 wpm typing; training is provided. You must be able to obtain a Public Trust and have lived in the US 3 of the past 5 years. Shifts fall between 8 AM and 8 PM on weekdays, and the posting also asks for night, weekend and holiday availability. Pay is low for a degree holder - treat it as a way to build help desk experience. Posted 12/11/2026.",
+    "fit": {
+      "level": 4,
+      "skills": 3,
+      "location": 5,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "GED minimum, but it asks for 1 year of customer service experience.",
+      "skills": "Account support and ticketing build help desk experience; it uses little of your SQL or Java.",
+      "location": "Fully remote.",
+      "barrier": "Public Trust required - you are eligible; no certification needed.",
+      "employer": "Large federal contractor with tuition reimbursement and paid time off."
+    },
+    "intel": {
+      "size": "Large federal contractor",
+      "hq": "Reston, VA",
+      "remotePolicy": "Remote in the US",
+      "news": "Posted 12/11/2026",
+      "magnet": "ServiceNow experience on a federal health program"
+    },
+    "postedDate": "2026-12-11",
+    "posted": "2026-12-11",
+    "lastVerified": "2026-12-16",
+    "id": 17
   },
   {
     "score": 72,
@@ -625,7 +805,7 @@
     "postedDate": "2026-11-30",
     "posted": "2026-11-30",
     "lastVerified": "2026-12-14",
-    "id": 14
+    "id": 18
   },
   {
     "score": 72,
@@ -670,7 +850,7 @@
     "postedDate": "2026-12-14",
     "posted": "2026-12-14",
     "lastVerified": "2026-12-15",
-    "id": 15
+    "id": 19
   },
   {
     "score": 70,
@@ -715,7 +895,52 @@
     "postedDate": "2026-12-10",
     "posted": "2026-12-10",
     "lastVerified": "2026-12-15",
-    "id": 16
+    "id": 20
+  },
+  {
+    "score": 68,
+    "title": "Jr. Geospatial Research Analyst",
+    "company": "SOSi",
+    "market": "Remote",
+    "city": "Remote",
+    "salary": "$49,218 - $102,223/yr",
+    "payMin": 49218,
+    "payMax": 102223,
+    "employmentType": "Full Time",
+    "roleType": "Data Analyst",
+    "sector": "Federal",
+    "priority": "Stretch",
+    "url": "https://jobs.smartrecruiters.com/SOSi1/3743990017427766",
+    "reqId": "3743990017427766",
+    "clearance": "None",
+    "certRequired": false,
+    "certNote": "",
+    "notes": "Junior data role on a planned Defense Department program - quality control of mapping datasets, metadata tagging, source checks, dashboard updates and documentation. Contingent on the company winning the contract, so there may be no job to start right away. Accepts a bachelor's in computer science, business analytics, GIS or a closely related field in place of 2 years of experience. The posting also expects working knowledge of Esri ArcGIS tools, which is the main gap; SQL and HTML are a plus. Clearance requirement listed as none. Fully remote. Posted 12/14/2026.",
+    "fit": {
+      "level": 4,
+      "skills": 3,
+      "location": 5,
+      "barrier": 3,
+      "employer": 3
+    },
+    "fitNotes": {
+      "level": "Junior title; a related bachelor's degree stands in for the 2 years of experience.",
+      "skills": "Your SQL and data-quality skills help, but ArcGIS experience is expected.",
+      "location": "Fully remote.",
+      "barrier": "No clearance listed, but the job depends on a contract award.",
+      "employer": "Private defense contractor; the start date is uncertain."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Reston, VA",
+      "remotePolicy": "Fully remote",
+      "news": "Posted 12/14/2026",
+      "magnet": "Degree accepted in place of experience"
+    },
+    "postedDate": "2026-12-14",
+    "posted": "2026-12-14",
+    "lastVerified": "2026-12-16",
+    "id": 21
   },
   {
     "market": "MD",
@@ -760,7 +985,7 @@
       "news": "Posted 11/30/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 17
+    "id": 22
   },
   {
     "score": 64,
@@ -804,7 +1029,7 @@
     "postedDate": "2026-12-03",
     "posted": "2026-12-03",
     "lastVerified": "2026-12-14",
-    "id": 18
+    "id": 23
   },
   {
     "score": 64,
@@ -849,6 +1074,6 @@
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
     "lastVerified": "2026-12-15",
-    "id": 19
+    "id": 24
   }
 ]
