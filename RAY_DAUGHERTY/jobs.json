@@ -1,5 +1,50 @@
 [
   {
+    "score": 90,
+    "title": "Help Desk Technician",
+    "company": "City of Westminster",
+    "city": "Westminster, MD",
+    "salary": "$23.00 - $25.00/hr",
+    "payMin": 47840,
+    "payMax": 52000,
+    "employmentType": "Full Time",
+    "roleType": "Help Desk",
+    "sector": "Government",
+    "priority": "High",
+    "url": "https://www.westminstermd.gov/Jobs.aspx?UniqueId=108&From=All&CommunityJobs=False&JobID=Help-Desk-Technician-262",
+    "reqId": "Help-Desk-Technician-262",
+    "notes": "Written for someone starting an IT career - first point of contact for city employees, basic hardware, software and network troubleshooting, computer and phone setup, ticket tracking, user accounts and user training. Asks for a high school diploma and 1-2 years of hands-on computer or IT support experience, and says school, internships and entry-level roles count. A+ or Network+ is a plus, not required. Benefits include health insurance and the Maryland State Pension System. The posting does not state weekly hours, but the benefits listed are those of a regular position - confirm. Apply on the city site: there are two forms to complete. Posted 12/15/2026, open until filled, so apply early.",
+    "fit": {
+      "level": 5,
+      "skills": 4,
+      "location": 5,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Early-career role where school and internships count toward the 1-2 years.",
+      "skills": "Your networking fundamentals, Microsoft Office and documentation skills fit; show hands-on troubleshooting from coursework or personal projects.",
+      "location": "Westminster - core commute.",
+      "barrier": "No clearance or certification required.",
+      "employer": "City government with pension and health benefits."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Westminster, MD",
+      "remotePolicy": "Not stated in the posting",
+      "news": "Posted 12/15/2026, open until filled",
+      "magnet": "State pension and a small IT team where you see everything"
+    },
+    "posted": "2026-12-15",
+    "market": "MD",
+    "certRequired": false,
+    "certNote": "",
+    "clearance": "None",
+    "postedDate": "2026-12-15",
+    "lastVerified": "2026-12-17",
+    "id": 1
+  },
+  {
     "score": 86,
     "title": "Associate Triage Analyst",
     "company": "Huntress",
@@ -42,7 +87,7 @@
     "postedDate": "2026-12-15",
     "posted": "2026-12-15",
     "lastVerified": "2026-12-16",
-    "id": 1
+    "id": 2
   },
   {
     "score": 84,
@@ -86,8 +131,8 @@
     },
     "postedDate": "2026-11-19",
     "posted": "2026-11-19",
-    "lastVerified": "2026-12-14",
-    "id": 2
+    "lastVerified": "2026-12-17",
+    "id": 3
   },
   {
     "score": 84,
@@ -132,7 +177,7 @@
     "posted": "2026-11-24",
     "lastVerified": "2026-12-15",
     "reqId": "5308152007",
-    "id": 3
+    "id": 4
   },
   {
     "score": 83,
@@ -177,7 +222,7 @@
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
     "lastVerified": "2026-12-16",
-    "id": 4
+    "id": 5
   },
   {
     "score": 81,
@@ -222,7 +267,7 @@
     "posted": "2026-12-01",
     "lastVerified": "2026-12-15",
     "reqId": "5310840007",
-    "id": 5
+    "id": 6
   },
   {
     "score": 80,
@@ -266,52 +311,7 @@
     },
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
-    "lastVerified": "2026-12-14",
-    "id": 6
-  },
-  {
-    "score": 80,
-    "title": "IT Support Technician",
-    "company": "Allan Myers",
-    "market": "MD",
-    "city": "Fallston, MD",
-    "salary": "Not published",
-    "payMin": null,
-    "payMax": null,
-    "employmentType": "Full Time",
-    "roleType": "IT Support",
-    "sector": "Commercial",
-    "priority": "High",
-    "url": "https://careers.allanmyers.com/jobs/15352?lang=en-us",
-    "reqId": "15352",
-    "clearance": "None",
-    "certRequired": false,
-    "certNote": "",
-    "notes": "The posting describes this as an entry-level position - first point of contact for technical support at a large Mid-Atlantic construction company: password resets, printer and scanner setup, SharePoint / OneDrive and VPN connectivity, mobile device deployment, basic diagnostics on computers, tablets and phones, ticket triage and escalation, and installing and maintaining hardware and software. Asks for 0-3 years in an IT support role or a relevant internship; a bachelor's degree in IT, business or a related field is preferred. Not a remote position. Fallston (Harford County) is a reach commute of about 50-60 minutes. Posted 11/17/2026.",
-    "fit": {
-      "level": 5,
-      "skills": 4,
-      "location": 3,
-      "barrier": 5,
-      "employer": 3
-    },
-    "fitNotes": {
-      "level": "Explicitly entry-level - 0-3 years or a relevant internship.",
-      "skills": "Your IT coursework, documentation skills and internship experience line up with first-line support and ticket triage.",
-      "location": "Fallston - reach commute of about 50-60 minutes, on site.",
-      "barrier": "No clearance or certification required.",
-      "employer": "Large regional heavy-civil contractor with an in-house IT team."
-    },
-    "intel": {
-      "size": null,
-      "hq": null,
-      "remotePolicy": "On site - not a remote position",
-      "news": "Posted 11/17/2026",
-      "magnet": "Entry-level IT role outside the cleared-contractor track"
-    },
-    "postedDate": "2026-11-17",
-    "posted": "2026-11-17",
-    "lastVerified": "2026-12-14",
+    "lastVerified": "2026-12-17",
     "id": 7
   },
   {
@@ -448,6 +448,51 @@
     "id": 10
   },
   {
+    "score": 77,
+    "title": "Junior Information Technology Security Analyst - Non-Merit",
+    "company": "Baltimore County",
+    "city": "Towson, MD",
+    "salary": "$37.96 - $50.16/hr, 34 hours per week",
+    "payMin": 78957,
+    "payMax": 104333,
+    "employmentType": "Part Time",
+    "roleType": "Cybersecurity",
+    "sector": "Government",
+    "priority": "Medium",
+    "url": "https://www.governmentjobs.com/careers/baltimorecounty/jobs/5582702/junior-information-technology-security-analyst-non-merit",
+    "reqId": "NM.133 12-26 OIT",
+    "notes": "Junior security role on the county Access Management team - watching email and SIEM alerts for threats, auditing account access, running security awareness training and phishing simulations, vulnerability scans and incident support. Information Systems is a named degree. Requires an associate or bachelor's degree plus 1 year of directly related experience, or an equivalent combination of education, experience, training and certifications. Non-merit position at 34 hours per week, so actual starting pay is about $67,000 a year, and you should confirm which benefits apply. Includes an on-call rotation. Attach your transcript or diploma and fill in every Work Experience field - the county rejects incomplete applications and does not use a resume to judge qualifications. Opened 12/16/2026, closes 12/30/2026 at 4:30 PM.",
+    "fit": {
+      "level": 4,
+      "skills": 4,
+      "location": 5,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Junior title; asks for 1 year of related experience or an equivalent combination.",
+      "skills": "Your information security fundamentals, systems analysis and documentation fit; SIEM tools would be new.",
+      "location": "Towson - core commute.",
+      "barrier": "No clearance or certification; the 1-year requirement is the main hurdle.",
+      "employer": "County government IT office; non-merit status sits outside the merit system."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Towson, MD",
+      "remotePolicy": "Not stated in the posting",
+      "news": "Opened 12/16/2026, closes 12/30/2026",
+      "magnet": "Information Systems is a named degree; list may fill future vacancies"
+    },
+    "posted": "2026-12-16",
+    "market": "MD",
+    "certRequired": false,
+    "certNote": "",
+    "clearance": "None",
+    "postedDate": "2026-12-16",
+    "lastVerified": "2026-12-17",
+    "id": 11
+  },
+  {
     "score": 76,
     "title": "IT Service Desk Analyst I",
     "company": "GBMC HealthCare",
@@ -490,7 +535,7 @@
     "postedDate": "2026-12-07",
     "posted": "2026-12-07",
     "lastVerified": "2026-12-15",
-    "id": 11
+    "id": 12
   },
   {
     "score": 76,
@@ -534,8 +579,8 @@
     },
     "postedDate": "2026-12-04",
     "posted": "2026-12-04",
-    "lastVerified": "2026-12-15",
-    "id": 12
+    "lastVerified": "2026-12-17",
+    "id": 13
   },
   {
     "score": 75,
@@ -580,7 +625,52 @@
     "postedDate": "2026-12-08",
     "posted": "2026-12-08",
     "lastVerified": "2026-12-14",
-    "id": 13
+    "id": 14
+  },
+  {
+    "score": 75,
+    "title": "IT Support Technician",
+    "company": "SpaceX",
+    "city": "Westminster, MD",
+    "salary": "$32.00 - $38.00/hr (Level 1); higher levels run to $50.00/hr",
+    "payMin": 66560,
+    "payMax": 79040,
+    "employmentType": "Full Time",
+    "roleType": "IT Support",
+    "sector": "Commercial",
+    "priority": "Medium",
+    "url": "https://job-boards.greenhouse.io/spacex/jobs/8982109002",
+    "reqId": "8982109002",
+    "notes": "On-site IT support at the company's Westminster manufacturing site - setting up and repairing computers, printers and mobile devices, tracking equipment, network troubleshooting down to VLAN settings, and writing instructions for users. Requires a high school diploma and 1+ years of professional experience supporting computers and IP networks in an enterprise setting, plus experience with Microsoft technologies. The posting describes an experienced technician, so this is a reach without paid IT work. Must be willing to work all shifts, overtime and weekends, hold a driver's license, pass an Air Force background check and be a US citizen or otherwise ITAR-eligible. A+ or Network+ is preferred only. The posting does not state full or part time - confirm. Posted 12/11/2026.",
+    "fit": {
+      "level": 3,
+      "skills": 3,
+      "location": 5,
+      "barrier": 4,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Asks for 1+ years of professional enterprise IT support.",
+      "skills": "Your networking fundamentals and technical documentation help; hands-on hardware support is the gap.",
+      "location": "Westminster - core commute.",
+      "barrier": "Background check and ITAR eligibility; no certification required.",
+      "employer": "Well-known aerospace company with stock eligibility and a demanding schedule."
+    },
+    "intel": {
+      "size": null,
+      "hq": null,
+      "remotePolicy": "On site",
+      "news": "Posted 12/11/2026",
+      "magnet": "Level 1 pay of $32-$38/hr and stock eligibility"
+    },
+    "posted": "2026-12-11",
+    "market": "MD",
+    "certRequired": false,
+    "certNote": "",
+    "clearance": "None",
+    "postedDate": "2026-12-11",
+    "lastVerified": "2026-12-17",
+    "id": 15
   },
   {
     "score": 74,
@@ -588,8 +678,8 @@
     "company": "Sinclair",
     "market": "MD",
     "city": "Hunt Valley, MD",
-    "salary": "$65,600 - $82,000/yr",
-    "payMin": 65600,
+    "salary": "$70,000 - $82,000/yr",
+    "payMin": 70000,
     "payMax": 82000,
     "employmentType": "Full Time",
     "roleType": "Junior Developer",
@@ -624,8 +714,8 @@
     },
     "postedDate": "2026-11-24",
     "posted": "2026-11-24",
-    "lastVerified": "2026-12-14",
-    "id": 14
+    "lastVerified": "2026-12-17",
+    "id": 16
   },
   {
     "score": 74,
@@ -670,7 +760,7 @@
     "postedDate": "2026-12-11",
     "posted": "2026-12-11",
     "lastVerified": "2026-12-15",
-    "id": 15
+    "id": 17
   },
   {
     "score": 73,
@@ -715,52 +805,7 @@
     "postedDate": "2026-12-14",
     "posted": "2026-12-14",
     "lastVerified": "2026-12-15",
-    "id": 16
-  },
-  {
-    "score": 73,
-    "title": "Tier 1 Customer Service Representative",
-    "company": "Leidos",
-    "market": "Remote",
-    "city": "Remote",
-    "salary": "$17.86/hr",
-    "payMin": 37149,
-    "payMax": 37149,
-    "employmentType": "Full Time",
-    "roleType": "Help Desk",
-    "sector": "Federal",
-    "priority": "Medium",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Tier-1-Customer-Service-Representative_R-00199061",
-    "reqId": "R-00199061",
-    "clearance": "Eligible/Sponsor",
-    "certRequired": false,
-    "certNote": "",
-    "notes": "Remote Tier 1 service desk for the federal health insurance marketplace systems - password resets, account unlocks, logging and routing tickets in ServiceNow, and answering phone and email inquiries. Requires a GED or higher, 1 year of customer service experience using multiple systems, and 40 wpm typing; training is provided. You must be able to obtain a Public Trust and have lived in the US 3 of the past 5 years. Shifts fall between 8 AM and 8 PM on weekdays, and the posting also asks for night, weekend and holiday availability. Pay is low for a degree holder - treat it as a way to build help desk experience. Posted 12/11/2026.",
-    "fit": {
-      "level": 4,
-      "skills": 3,
-      "location": 5,
-      "barrier": 4,
-      "employer": 4
-    },
-    "fitNotes": {
-      "level": "GED minimum, but it asks for 1 year of customer service experience.",
-      "skills": "Account support and ticketing build help desk experience; it uses little of your SQL or Java.",
-      "location": "Fully remote.",
-      "barrier": "Public Trust required - you are eligible; no certification needed.",
-      "employer": "Large federal contractor with tuition reimbursement and paid time off."
-    },
-    "intel": {
-      "size": "Large federal contractor",
-      "hq": "Reston, VA",
-      "remotePolicy": "Remote in the US",
-      "news": "Posted 12/11/2026",
-      "magnet": "ServiceNow experience on a federal health program"
-    },
-    "postedDate": "2026-12-11",
-    "posted": "2026-12-11",
-    "lastVerified": "2026-12-16",
-    "id": 17
+    "id": 18
   },
   {
     "score": 72,
@@ -804,8 +849,8 @@
     },
     "postedDate": "2026-11-30",
     "posted": "2026-11-30",
-    "lastVerified": "2026-12-14",
-    "id": 18
+    "lastVerified": "2026-12-17",
+    "id": 19
   },
   {
     "score": 72,
@@ -849,8 +894,8 @@
     },
     "postedDate": "2026-12-14",
     "posted": "2026-12-14",
-    "lastVerified": "2026-12-15",
-    "id": 19
+    "lastVerified": "2026-12-17",
+    "id": 20
   },
   {
     "score": 70,
@@ -895,7 +940,52 @@
     "postedDate": "2026-12-10",
     "posted": "2026-12-10",
     "lastVerified": "2026-12-15",
-    "id": 20
+    "id": 21
+  },
+  {
+    "score": 70,
+    "title": "Computer Support Assistant (IT@JH Networking, Telecom and Data Ctr)",
+    "company": "Johns Hopkins University",
+    "city": "Baltimore, MD",
+    "salary": "$16.10 - $25.90/hr",
+    "payMin": 33488,
+    "payMax": 53872,
+    "employmentType": "PRN",
+    "roleType": "IT Support",
+    "sector": "Commercial",
+    "priority": "Medium",
+    "url": "https://hiring.jhu.edu/careers/job/1133916282517",
+    "reqId": "122737",
+    "notes": "Casual/on-call networking role with a varying weekday schedule - the posting targets about $25,272 in pay, so treat it as a way to build hands-on experience rather than a full salary. Helps the wireless team replace network equipment, learn wireless site surveys with Ekahau, and troubleshoot basic network and device problems under guidance. Requires a high school diploma, some college and some experience, and additional education can substitute for experience. Networking or wireless training is preferred only. Hybrid at the Homewood campus. Posted 12/15/2026.",
+    "fit": {
+      "level": 5,
+      "skills": 4,
+      "location": 5,
+      "barrier": 5,
+      "employer": 4
+    },
+    "fitNotes": {
+      "level": "Assistant-level role with guidance; education can stand in for experience.",
+      "skills": "Your networking fundamentals apply directly, and the wireless survey skills are taught on the job.",
+      "location": "Baltimore - core commute, hybrid.",
+      "barrier": "No clearance or certification required.",
+      "employer": "Major research university; casual status may mean limited benefits."
+    },
+    "intel": {
+      "size": null,
+      "hq": "Baltimore, MD",
+      "remotePolicy": "Hybrid, Homewood campus",
+      "news": "Posted 12/15/2026",
+      "magnet": "Hands-on networking experience with a large IT team"
+    },
+    "posted": "2026-12-15",
+    "market": "MD",
+    "certRequired": false,
+    "certNote": "",
+    "clearance": "None",
+    "postedDate": "2026-12-15",
+    "lastVerified": "2026-12-17",
+    "id": 22
   },
   {
     "score": 68,
@@ -939,8 +1029,8 @@
     },
     "postedDate": "2026-12-14",
     "posted": "2026-12-14",
-    "lastVerified": "2026-12-16",
-    "id": 21
+    "lastVerified": "2026-12-17",
+    "id": 23
   },
   {
     "market": "MD",
@@ -956,7 +1046,7 @@
     "clearance": "Eligible/Sponsor",
     "certRequired": false,
     "certNote": "",
-    "lastVerified": "2026-12-14",
+    "lastVerified": "2026-12-17",
     "score": 67,
     "title": "2027 Graduate - Mission Modeling Analyst",
     "url": "https://careers.jhuapl.edu/new-grads/jobs/61041",
@@ -985,7 +1075,7 @@
       "news": "Posted 11/30/2026",
       "magnet": "Sponsors clearances; hires new grads every year"
     },
-    "id": 22
+    "id": 24
   },
   {
     "score": 64,
@@ -1029,7 +1119,7 @@
     "postedDate": "2026-12-03",
     "posted": "2026-12-03",
     "lastVerified": "2026-12-14",
-    "id": 23
+    "id": 25
   },
   {
     "score": 64,
@@ -1074,6 +1164,6 @@
     "postedDate": "2026-11-23",
     "posted": "2026-11-23",
     "lastVerified": "2026-12-15",
-    "id": 24
+    "id": 26
   }
 ]
